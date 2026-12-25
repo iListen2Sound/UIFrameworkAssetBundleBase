@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.8f1
-CRC: 248154355
+CRC: 3699581554
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: adad98a772433e4e5ae3031f52661545
+    Hash: c3e8849c3b75ddeb9b5b3b5e5d261092
   TypeTreeHash:
     serializedVersion: 2
-    Hash: f645c758da1325d1e088a54a5ce857e9
+    Hash: 126b9eecb4478200cc661b55df228afe
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 0e5d34a67a812f01ab98529452bbc925
+    Hash: a616c11d92dd85a95e71e86d687c3c72
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -61,6 +61,8 @@ ClassTypes:
   Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
 - Class: 114
@@ -191,18 +193,99 @@ SerializeReferenceClassIdentifiers:
 - AssemblyName: UnityEngine.UI
   ClassName: UnityEngine.UI.Toggle/ToggleEvent
 Assets:
+- Assets/UIFramework/Icons/RoundingBackground 2.png
+- Assets/UIFramework/Icons/Steam Frame/unused/switch_dpad_up_outline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_horizontal.png
+- Assets/UIFramework/Icons/Steam Frame/RTopOutline.png
+- Assets/UIFramework/PrefEntryInt.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_none.png
+- Assets/UIFramework/Icons/Steam Frame/LOutside.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_down.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_horizontal_outline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/LfacebuttontopOutline.png
+- Assets/UIFramework/Icons/Steam Frame/RPrimary.png
+- Assets/UIFramework/Icons/Steam Frame/unused/Lfacebuttontop.png
+- Assets/UIFramework/PrefEntryComboArray.prefab
+- Assets/UIFramework/Icons/Steam Frame/RMenu.png
+- Assets/UIFramework/Icons/Steam Frame/LBumper.png
+- Assets/UIFramework/CategoryTab.prefab
+- Assets/UIFramework/Icons/Steam Frame/RSecondaryOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/Lfacebuttonoutside.png
 - Assets/UIFramework/PrefEntryButton.prefab
+- Assets/UIFramework/Icons/Steam Frame/RSystemOutline.png
+- Assets/UIFramework/Icons/Steam Frame/LGrip.png
+- Assets/UIFramework/PrefEntryDoubleDropdown.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_horizontal.png
+- Assets/UIFramework/Old Individual Prefabs/PrefEntryFloat.prefab
+- Assets/UIFramework/Icons/Steam Frame/LBumperOutline.png
+- Assets/UIFramework/UIFramework.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad.png
+- Assets/UIFramework/Icons/Steam Frame/RTop.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_left.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_horizontal.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_right.png
+- Assets/UIFramework/PrefEntryText.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_vertical.png
+- Assets/UIFramework/Icons/Steam Frame/RBumperOutline.png
+- Assets/UIFramework/DialogBox.prefab
+- Assets/UIFramework/PrefEntrySlider.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_all.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l.png
+- Assets/UIFramework/Icons/Steam Frame/RSystem.png
+- Assets/UIFramework/Icons/Steam Frame/RGripOutline.png
+- Assets/UIFramework/Icons/Steam Frame/LTriggerClick.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_down.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_vertical.png
+- Assets/UIFramework/Icons/Steam Frame/RGripClick.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_left.png
+- Assets/UIFramework/Icons/Steam Frame/RTriggerOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_vertical.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r_up.png
+- Assets/UIFramework/Icons/Steam Frame/unused/switch_dpad_down_outline.png
+- Assets/UIFramework/Icons/Steam Frame/RBumper.png
+- Assets/UIFramework/Icons/Steam Frame/LStick.png
+- Assets/UIFramework/Icons/Steam Frame/LTriggerOutline.png
+- Assets/UIFramework/Icons/Steam Frame/RStick.png
+- Assets/UIFramework/Icons/Steam Frame/controller_frame_left.png
+- Assets/UIFramework/Old Individual Prefabs/PrefEntryInt.prefab
+- Assets/UIFramework/Icons/Steam Frame/LTrigger.png
+- Assets/UIFramework/Icons/Steam Frame/LTop.png
+- Assets/UIFramework/Icons/Steam Frame/unused/switch_dpad_right_outline.png
+- Assets/UIFramework/Icons/Steam Frame/LMenu.png
+- Assets/UIFramework/ComboItem.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_up.png
+- Assets/UIFramework/Icons/Steam Frame/unused/Lfacebuttoninside.png
+- Assets/UIFramework/Icons/Steam Frame/LSecondary.png
+- Assets/UIFramework/Icons/Steam Frame/frame_stick_top_r.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_dpad_vertical_outline.png
+- Assets/UIFramework/Icons/Steam Frame/RTrigger.png
+- Assets/UIFramework/Icons/Steam Frame/ROutsideOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/Lfacebuttonbottom.png
+- Assets/UIFramework/Icons/Steam Frame/LMenuOutline.png
 - Assets/UIFramework/PrefEntryFloat.prefab
 - Assets/UIFramework/PrefEntryBool.prefab
-- Assets/UIFramework/Old Individual Prefabs/PrefEntryFloat.prefab
-- Assets/UIFramework/UIFramework.prefab
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_r.png
+- Assets/UIFramework/Icons/Steam Frame/unused/LfacebuttonoutsideOutline.png
 - Assets/UIFramework/PrefEntryDropdown.prefab
-- Assets/UIFramework/PrefEntryInt.prefab
-- Assets/UIFramework/PrefEntryText.prefab
-- Assets/UIFramework/DialogBox.prefab
-- Assets/UIFramework/Old Individual Prefabs/PrefEntryInt.prefab
-- Assets/UIFramework/PrefEntrySlider.prefab
+- Assets/UIFramework/Icons/Steam Frame/controller_frame_left_letter.png
+- Assets/UIFramework/Icons/Steam Frame/LPrimary.png
+- Assets/UIFramework/Icons/Steam Frame/unused/switch_dpad_left_outline.png
+- Assets/UIFramework/Icons/Steam Frame/RTriggerClick.png
+- Assets/UIFramework/Icons/Steam Frame/unused/controller_frame_right_letter.png
+- Assets/UIFramework/Icons/Steam Frame/unused/LfacebuttoninsideOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/controller_frame_right.png
 - Assets/UIFramework/ModEntry.prefab
-- Assets/UIFramework/CategoryTab.prefab
+- Assets/UIFramework/Icons/Steam Frame/RMenuOutline.png
+- Assets/UIFramework/Icons/Steam Frame/RSecondary.png
+- Assets/UIFramework/Icons/Steam Frame/unused/LfacebuttonbottomOutline.png
+- Assets/UIFramework/Icons/Steam Frame/RGrip.png
+- Assets/UIFramework/Icons/Steam Frame/RPrimaryOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_l_right.png
+- Assets/UIFramework/Icons/Steam Frame/LGripClick.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_side_l.png
 - Assets/UIFramework/Picker 2.0.prefab
+- Assets/UIFramework/Icons/Steam Frame/frame_stick_top_l.png
+- Assets/UIFramework/Icons/Steam Frame/ROutside.png
+- Assets/UIFramework/Icons/Steam Frame/LGripOutline.png
+- Assets/UIFramework/Icons/Steam Frame/unused/frame_stick_side_r.png
 Dependencies: []

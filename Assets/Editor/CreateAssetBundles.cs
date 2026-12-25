@@ -33,4 +33,17 @@ public class AssetBundleTools
         AssetDatabase.Refresh();
         Debug.Log("✅ Asset Bundles built successfully at: " + outputPath);
     }
+
+    private static void BuildAndroidBundles()
+    {
+        string outputPath = "Assets/AssetBundles/Android";
+
+        if(!System.IO.Directory.Exists(outputPath))
+            System.IO.Directory.CreateDirectory(outputPath);
+
+        BuildPipeline.BuildAssetBundles(outputPath, BuildAssetBundleOptions.None, BuildTarget.Android);
+
+        AssetDatabase.Refresh();
+        Debug.Log("✅ Android Asset Bundles built successfully at: " + outputPath);
+	}
 }
