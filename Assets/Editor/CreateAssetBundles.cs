@@ -3,47 +3,52 @@ using UnityEngine;
 
 public class AssetBundleTools
 {
-    [MenuItem("Assets/Asset Bundles/Clear All Bundle Assignments")]
-    private static void ClearAllBundleAssignments()
-    {
-        string[] allBundleNames = AssetDatabase.GetAllAssetBundleNames();
-        foreach (string bundle in allBundleNames)
-        {
-            AssetDatabase.RemoveAssetBundleName(bundle, true);
-        }
+	[MenuItem("Assets/Asset Bundles/Clear All Bundle Assignments")]
+	private static void ClearAllBundleAssignments()
+	{
+		string[] allBundleNames = AssetDatabase.GetAllAssetBundleNames();
+		foreach (string bundle in allBundleNames)
+		{
+			AssetDatabase.RemoveAssetBundleName(bundle, true);
+		}
 
-        AssetDatabase.SaveAssets();
-        Debug.Log($"✅ Cleared {allBundleNames.Length} AssetBundle assignments.");
-    }
+		AssetDatabase.SaveAssets();
+		Debug.Log($"✅ Cleared {allBundleNames.Length} AssetBundle assignments.");
+	}
 
-    [MenuItem("Assets/Asset Bundles/Build All Bundles _F6")]
-    private static void BuildAllBundles()
-    {
-        string outputPath = "Assets/AssetBundles";
+	[MenuItem("Assets/Asset Bundles/Build All Bundles _F6")]
+	private static void BuildAllBundles()
+	{
+		string outputPath = "Assets/AssetBundles/Windows";
 
-        if (!System.IO.Directory.Exists(outputPath))
-            System.IO.Directory.CreateDirectory(outputPath);
+		if (!System.IO.Directory.Exists(outputPath))
+			System.IO.Directory.CreateDirectory(outputPath);
 
-        BuildPipeline.BuildAssetBundles(
-            outputPath,
-            BuildAssetBundleOptions.None,
-            EditorUserBuildSettings.activeBuildTarget
-        );
+		BuildPipeline.BuildAssetBundles(
+			outputPath,
+			BuildAssetBundleOptions.None,
+			EditorUserBuildSettings.activeBuildTarget
+		);
 
-        AssetDatabase.Refresh();
-        Debug.Log("✅ Asset Bundles built successfully at: " + outputPath);
-    }
+		AssetDatabase.Refresh();
+		Debug.Log("✅ Asset Bundles built successfully at: " + outputPath);
 
-    private static void BuildAndroidBundles()
-    {
-        string outputPath = "Assets/AssetBundles/Android";
+		BuildAndroidBundles();
+	}
+	[MenuItem("Assets/Asset Bundles/Build Android Bundles _F7")]
+	private static void BuildAndroidBundles()
+	{
+		string outputPath = "Assets/AssetBundles/Android";
 
-        if(!System.IO.Directory.Exists(outputPath))
-            System.IO.Directory.CreateDirectory(outputPath);
+		if (!System.IO.Directory.Exists(outputPath))
+			System.IO.Directory.CreateDirectory(outputPath);
 
-        BuildPipeline.BuildAssetBundles(outputPath, BuildAssetBundleOptions.None, BuildTarget.Android);
+		BuildPipeline.BuildAssetBundles(
+			outputPath,
+			BuildAssetBundleOptions.None,
+			BuildTarget.Android);
 
-        AssetDatabase.Refresh();
-        Debug.Log("✅ Android Asset Bundles built successfully at: " + outputPath);
+		AssetDatabase.Refresh();
+		Debug.Log("✅ Android Asset Bundles built successfully at: " + outputPath);
 	}
 }

@@ -1,0 +1,252 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.8f1
+CRC: 2305163968
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 81966b2a6c7a41d7c53c7d01e3170786
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bec456cbd485545793759acc09dbbf53
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2bc279f75978046d61bdf339801f4ac9
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7b743370ac3e4ec2a1668f5455a8ef8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2da0c512f12947e489f739169773d7ca, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.FaceInfo_Legacy
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.FontAssetCreationSettings
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.KerningTable
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_Character
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_Dropdown/DropdownEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_Dropdown/OptionData
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_Dropdown/OptionDataList
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_FontFeatureTable
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_FontWeightPair
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_InputField/OnChangeEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_InputField/SelectionEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_InputField/SubmitEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_InputField/TextSelectionEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_InputField/TouchScreenKeyboardEvent
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.VertexGradient
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.FaceInfo
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.Glyph
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphMetrics
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphRect
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.LowLevel.GlyphValueRecord
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ScrollRect/ScrollRectEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Scrollbar/ScrollEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Toggle/ToggleEvent
+Assets:
+- Assets/UIFramework/Icons/RoundingBackground 2.png
+- Assets/UIFramework/Icons/SteamFrame/unused/switch_dpad_up_outline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_horizontal.png
+- Assets/UIFramework/Icons/SteamFrame/RTopOutline.png
+- Assets/UIFramework/PrefEntryInt.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_none.png
+- Assets/UIFramework/Icons/SteamFrame/LOutside.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_down.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_horizontal_outline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/LfacebuttontopOutline.png
+- Assets/UIFramework/Icons/SteamFrame/RPrimary.png
+- Assets/UIFramework/Icons/SteamFrame/unused/Lfacebuttontop.png
+- Assets/UIFramework/PrefEntryComboArray.prefab
+- Assets/UIFramework/Icons/SteamFrame/RMenu.png
+- Assets/UIFramework/Icons/SteamFrame/LBumper.png
+- Assets/UIFramework/CategoryTab.prefab
+- Assets/UIFramework/Icons/SteamFrame/RSecondaryOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/Lfacebuttonoutside.png
+- Assets/UIFramework/PrefEntryButton.prefab
+- Assets/UIFramework/Icons/SteamFrame/RSystemOutline.png
+- Assets/UIFramework/Icons/SteamFrame/LGrip.png
+- Assets/UIFramework/PrefEntryDoubleDropdown.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_horizontal.png
+- Assets/UIFramework/Old Individual Prefabs/PrefEntryFloat.prefab
+- Assets/UIFramework/Icons/SteamFrame/LBumperOutline.png
+- Assets/UIFramework/UIFramework.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad.png
+- Assets/UIFramework/Icons/SteamFrame/RTop.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_left.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_horizontal.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_right.png
+- Assets/UIFramework/PrefEntryText.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_vertical.png
+- Assets/UIFramework/Icons/SteamFrame/RBumperOutline.png
+- Assets/UIFramework/DialogBox.prefab
+- Assets/UIFramework/PrefEntrySlider.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_all.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l.png
+- Assets/UIFramework/Icons/SteamFrame/RSystem.png
+- Assets/UIFramework/Icons/SteamFrame/RGripOutline.png
+- Assets/UIFramework/Icons/SteamFrame/LTriggerClick.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_down.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_vertical.png
+- Assets/UIFramework/Icons/SteamFrame/LSystem.png
+- Assets/UIFramework/Icons/SteamFrame/RGripClick.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_left.png
+- Assets/UIFramework/Icons/SteamFrame/RTriggerOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_vertical.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r_up.png
+- Assets/UIFramework/Icons/SteamFrame/unused/switch_dpad_down_outline.png
+- Assets/UIFramework/Icons/SteamFrame/RBumper.png
+- Assets/UIFramework/Icons/SteamFrame/LStick.png
+- Assets/UIFramework/Icons/SteamFrame/LTriggerOutline.png
+- Assets/UIFramework/Icons/SteamFrame/RStick.png
+- Assets/UIFramework/Icons/SteamFrame/controller_frame_left.png
+- Assets/UIFramework/Old Individual Prefabs/PrefEntryInt.prefab
+- Assets/UIFramework/Icons/SteamFrame/LTrigger.png
+- Assets/UIFramework/Icons/SteamFrame/LTop.png
+- Assets/UIFramework/Icons/SteamFrame/unused/switch_dpad_right_outline.png
+- Assets/UIFramework/Icons/SteamFrame/LMenu.png
+- Assets/UIFramework/ComboItem.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_up.png
+- Assets/UIFramework/Icons/SteamFrame/unused/Lfacebuttoninside.png
+- Assets/UIFramework/Icons/SteamFrame/frame_stick_top_r.png
+- Assets/UIFramework/Icons/SteamFrame/LSecondary.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_dpad_vertical_outline.png
+- Assets/UIFramework/Icons/SteamFrame/RTrigger.png
+- Assets/UIFramework/Icons/SteamFrame/ROutsideOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/Lfacebuttonbottom.png
+- Assets/UIFramework/Icons/SteamFrame/LMenuOutline.png
+- Assets/UIFramework/PrefEntryFloat.prefab
+- Assets/UIFramework/PrefEntryBool.prefab
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_r.png
+- Assets/UIFramework/Icons/SteamFrame/unused/LfacebuttonoutsideOutline.png
+- Assets/UIFramework/Icons/SteamFrame/LSystemOutline.png
+- Assets/UIFramework/PrefEntryDropdown.prefab
+- Assets/UIFramework/Icons/SteamFrame/controller_frame_left_letter.png
+- Assets/UIFramework/Icons/SteamFrame/LPrimary.png
+- Assets/UIFramework/Icons/SteamFrame/unused/switch_dpad_left_outline.png
+- Assets/UIFramework/Icons/SteamFrame/RTriggerClick.png
+- Assets/UIFramework/Icons/SteamFrame/unused/controller_frame_right_letter.png
+- Assets/UIFramework/Icons/SteamFrame/unused/LfacebuttoninsideOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/controller_frame_right.png
+- Assets/UIFramework/ModEntry.prefab
+- Assets/UIFramework/Icons/SteamFrame/RMenuOutline.png
+- Assets/UIFramework/Icons/SteamFrame/RSecondary.png
+- Assets/UIFramework/Icons/SteamFrame/unused/LfacebuttonbottomOutline.png
+- Assets/UIFramework/Icons/SteamFrame/RGrip.png
+- Assets/UIFramework/Icons/SteamFrame/RPrimaryOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_l_right.png
+- Assets/UIFramework/Icons/SteamFrame/LGripClick.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_side_l.png
+- Assets/UIFramework/Icons/SteamFrame/frame_stick_top_l.png
+- Assets/UIFramework/Icons/SteamFrame/ROutside.png
+- Assets/UIFramework/Icons/SteamFrame/LGripOutline.png
+- Assets/UIFramework/Icons/SteamFrame/unused/frame_stick_side_r.png
+Dependencies: []
